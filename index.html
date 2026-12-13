@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Profile</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Arial, sans-serif; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      color: #0f172a;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      max-width: 560px;
+      width: 100%;
+      overflow: hidden;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+    }
+    .banner {
+      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+      color: #ffffff;
+      padding: 28px 24px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      border: 2px solid #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .banner h1 { font-size: 1.5rem; margin-bottom: 4px; }
+    .banner p { opacity: 0.9; font-size: 0.95rem; }
+    .body { padding: 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .field {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .field span { display: block; font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .field strong { font-size: 0.95rem; color: #0f172a; }
+    h2 { font-size: 1rem; margin-bottom: 10px; color: #1e293b; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="banner">
+      <div class="avatar">SS</div>
+      <div>
+        <h1>Sakthivel S</h1>
+        <p>Software Engineer &bull; Engineering Department</p>
+      </div>
+    </header>
+    <section class="body">
+      <div class="grid">
+        <div class="field"><span>Employee ID</span><strong>EMP-2026-038</strong></div>
+        <div class="field"><span>Department</span><strong>Cyber Security &amp; Web</strong></div>
+        <div class="field"><span>Designation</span><strong>Junior Developer</strong></div>
+        <div class="field"><span>Email</span><strong>sakthivel@example.com</strong></div>
+        <div class="field"><span>Phone</span><strong>+91 98765 43210</strong></div>
+        <div class="field"><span>Location</span><strong>Chennai, India</strong></div>
+      </div>
+      <h2>Core Skills</h2>
+      <div class="skills">
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">React</span>
+        <span class="skill">Java</span>
+        <span class="skill">Python</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
